@@ -1,7 +1,3 @@
-# Getting strated with the VIP
-
-- Use the issues as a future/in-progress projects repository.
-
 Welcome to the VIP (Virtual Interactive Programming) project! Below are some essential resources and materials to help you get started with the project and its tools.
 
 ### Video Resources

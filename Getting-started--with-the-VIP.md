@@ -7,7 +7,13 @@ Welcome to the VIP (Virtual Interactive Programming) project! Below are some ess
    - For those interested in algorithm selection, check out **Video #4** in this series.
 
 2. **GPT vs Conjure**: 
-   - You don't have to watch this, but just for referencethis is the GPT vs Conjure [video](https://www.youtube.com/watch?v=thZhphkKqJ4).
+   - You don't have to watch this, but just for reference this is the GPT vs Conjure [video](https://www.youtube.com/watch?v=thZhphkKqJ4).
+ 
+3. **Benefits of Conjure**:
+   - To gain a deeper understanding of Conjure and constraint solving tools watch this presentation [Benefits of Abstract Modelling using Conjure](https://www.youtube.com/watch?v=BPQkxCfhlK4&pp=ygUmY29uanVyZSBsZWN0dXJlIGNvaW50cmFpbnQgcHJvZ3JhbW1pbmc%3D)
+
+
+   
 
 ### Documentation & Tutorials
 
@@ -32,8 +38,8 @@ Welcome to the VIP (Virtual Interactive Programming) project! Below are some ess
 - **Rust Beginners**: 
    - For those interested in Rust programming, the Rustlings project is a great way to get started: [Rustlings Project](https://github.com/rust-lang/rustlings)
    - Pair completing rustlings exercises with the Rust book [Interactive Rust Book](https://rust-book.cs.brown.edu/)
-   - YouTube Rust 
-   - YouTube Rust Tutorial [The Rust Lang Book](https://www.youtube.com/playlist?list=PLai5B987bZ9CoVR-QEIN9foz4QCJ0H2Y8)
+   - YouTube Rust Tutorial (Basics) [Rust Programming - Crash Course](https://www.youtube.com/playlist?list=PLZGM26Bt_cku5_-UkQCKEsAjbsX2DK9JR) 
+   - YouTube Rust Tutorial (More in-depth) [The Rust Lang Book](https://www.youtube.com/playlist?list=PLai5B987bZ9CoVR-QEIN9foz4QCJ0H2Y8)
 
 
 ### Suggested Task

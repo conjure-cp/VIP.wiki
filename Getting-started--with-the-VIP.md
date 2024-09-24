@@ -13,6 +13,8 @@ Welcome to the VIP (Virtual Interactive Programming) project! Below are some ess
 
 - **Conjure Documentation**: 
    - Detailed documentation for Conjure can be found here: [Conjure Documentation](https://conjure.readthedocs.io/en/latest/welcome.html)
+   - Research paper explaining Conjure can be found here: [Conjure: Automatic Generation of Constraint Models from Problem Specifications](https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/25534/Akgun_2022_AI_CONJURE_CC.pdf?sequence=1)
+
 
 - **Example Notebooks**: 
    - Explore a few example notebooks to better understand the tools. You can run these notebooks in Google Colab, modify them, and experiment: [Example Notebooks](https://github.com/ozgurakgun/notebooks)

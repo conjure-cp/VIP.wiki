@@ -32,6 +32,7 @@ Welcome to the VIP (Virtual Interactive Programming) project! Below are some ess
 - **Rust Beginners**: 
    - For those interested in Rust programming, the Rustlings project is a great way to get started: [Rustlings Project](https://github.com/rust-lang/rustlings)
    - [Interactive Rust Book](https://rust-book.cs.brown.edu/)
+   - YouTube Rust Tutorial [The Rust Lang Book](https://www.youtube.com/playlist?list=PLai5B987bZ9CoVR-QEIN9foz4QCJ0H2Y8)
 
 
 ### Suggested Task

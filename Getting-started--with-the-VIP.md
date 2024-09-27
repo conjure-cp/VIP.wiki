@@ -33,6 +33,19 @@ Welcome to the VIP (Virtual Interactive Programming) project! Below are some ess
 - **Collaborate on Teams**: 
    - Use Microsoft Teams to communicate with your group. Feel free to create threads, ask questions, and share insights.
 
+### Downloading Conjure 
+- **On Windows Using a Linux Executable Binary**:
+   - The binary can be downloaded from here: [conjure-v2.5.1-linux-with-solvers.zip](https://github.com/conjure-cp/conjure/releases/download/v2.5.1/conjure-v2.5.1-linux-with-solvers.zip)
+   - Extract the contents of the zip folder and save them in a folder under `c\Users\your_user_name`
+   - Install Windows Subsystem for Linux if you do not have it with the command `wsl --install` in the Command Prompt
+   - Open a wsl terminal with the command `wsl`
+   - Go to the `/bin` directory and copy the contents of the downloaded folder in your Windows system into it
+     `cp /mnt/c/Users/yourusername/path_to_conjure-v2.5.1-linux-with-solvers .`
+   - Check by running `conjure` command anywhere in your wsl terminal
+   - For savile row to be working java may need to be installed, in which case follow the instructions in the terminal
+ 
+
+
 ### Additional Resources
 
 - **Rust Beginners**: 

@@ -4,6 +4,7 @@ Welcome to the VIP (Virtual Interactive Programming) project! Below are some ess
 
 1. **Introductory Video Series**: 
    - A curated video playlist to get you started: [Intro Video Playlist](https://www.youtube.com/playlist?list=PLcByDTr7vRTYJ2s6DL-3bzjGwtQif33y3)
+   - I suggest everyone to watch **Video #1**
    - For those interested in algorithm selection, check out **Video #4** in this series.
 
 2. **GPT vs Conjure**: 

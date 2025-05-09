@@ -1,4 +1,4 @@
-Welcome to the VIP (Virtual Interactive Programming) project! Below are some essential resources and materials to help you get started with the project and its tools.
+Welcome to the VIP! Below are some essential resources and materials to help you get started with the project and its tools.
 
 ### Video Resources
 
